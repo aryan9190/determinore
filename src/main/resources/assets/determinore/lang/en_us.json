@@ -1,0 +1,22 @@
+{
+  "determinore.key.category": "DeterminOre",
+  "determinore.key.menu": "Open Ore Search Menu",
+  "determinore.key.toggle": "Toggle Overlay",
+  "determinore.key.reload": "Reload Ore Data",
+  
+  "determinore.message.toggled_on": "DeterminOre: Enabled",
+  "determinore.message.toggled_off": "DeterminOre: Disabled",
+  "determinore.message.reloaded": "DeterminOre: Reloaded data for chunk %s, %s",
+  
+  "determinore.gui.title": "DeterminOre Search",
+  
+  "determinore.ore.diamond": "Diamond",
+  "determinore.ore.redstone": "Redstone",
+  "determinore.ore.gold": "Gold",
+  "determinore.ore.iron": "Iron",
+  "determinore.ore.emerald": "Emerald",
+  "determinore.ore.lapis": "Lapis",
+  "determinore.ore.coal": "Coal",
+  "determinore.ore.copper": "Copper",
+  "determinore.ore.ancient_debris": "Ancient Debris"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "determinore",
+  "version": "${version}",
+  "name": "DeterminOre",
+  "description": "A client-side Fabric mod that predicts nearby ore locations from a world seed.",
+  "authors": [
+    "Antigravity"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/determinore/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.magsnake.determinore.DeterminOreClient"
+    ]
+  },
+  "mixins": [
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+  }
+}
